@@ -22,7 +22,7 @@ System.out.println("Total Number:- "+ TotalMarks);
     }
     void Percentage(){
         int TotalMarks = m1+m2+m3;
-        double Percentage = (TotalMarks / 300)*100;
+        double Percentage = (TotalMarks / 300.0)*100;
         System.out.println("Percentage: - "+Percentage);
     }
     void PassAndFail(){
@@ -35,7 +35,7 @@ System.out.println("Total Number:- "+ TotalMarks);
    
 }
 
-class MarksStudent{
+ public class MarksStudent{
     public static void main(String[] args){
         Student s = new Student();
         s.name = "Ram";
