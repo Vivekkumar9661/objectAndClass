@@ -27,7 +27,7 @@ class ElectricityBill {
     int unitConsumed;
     double billAmount;
     double surCharge;
-    double rate;
+    //double rate;
     double finalBillAmount;
 
     // PARAMETERIZED CONSTRUCTOR
