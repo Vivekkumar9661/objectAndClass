@@ -10,7 +10,7 @@
 // 4. Create a display() method to print account details.
 // 5. Create two objects with different account details.
 
-class BankAccount{
+public class BankAccount{
     String accountHolder;
     int accountNumber;
     double balance;
@@ -24,7 +24,7 @@ class BankAccount{
     }
      void deposite(double amount){
         balance = balance + amount;
-        System.out.println("addMony :- "+balance);
+        System.out.println("Deposite :- "+balance);
      }
      void withdraw(double amount){
          if (amount > balance) {
@@ -34,18 +34,25 @@ class BankAccount{
             System.out.println("Amount Withdrawn: " + amount);
         }
      }
+     void display(){
+        System.out.println("Account Holder Name : "+accountHolder);
+        System.out.println("Account Number : "+accountNumber);
+        System.out.println("Account Balance : "+ balance);
+     }
 
      public static void main(String[] args){
         BankAccount b1 = new BankAccount("Ram",40987340, 890000.0);
         BankAccount b2 = new BankAccount("Ramesh",40987345, 890000.0);
 
-        System.out.println("Account 1");
+        System.out.println("Account Number 1");
         b1.deposite(567890);
         b1.withdraw(234567);
+        b1.display();
 
-        System.out.println("Account 2");
+        System.out.println("Account Number 2");
         b2.deposite(98765);
         b2.withdraw(987654);
+        b2.display();
 
         
      }
